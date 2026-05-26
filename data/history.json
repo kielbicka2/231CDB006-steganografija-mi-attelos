@@ -1,0 +1,716 @@
+[
+  {
+    "laikzīme": "2026-04-26T17:13:41",
+    "uzvedne": "a violin resting on a wooden floor",
+    "ip": "78.18.176.1",
+    "datums": "2026-04-26",
+    "laiks": "17:13:41",
+    "atrašanās_vieta": {
+      "pilsēta": "Stambula",
+      "valsts": "Turcija"
+    },
+    "psnr": 52.14,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-04-27T07:38:20",
+    "uzvedne": "old wooden fishing boats in a quiet harbor",
+    "ip": "197.210.54.5",
+    "datums": "2026-04-27",
+    "laiks": "07:38:20",
+    "atrašanās_vieta": {
+      "pilsēta": "Lagosa",
+      "valsts": "Nigērija"
+    },
+    "psnr": 52.07,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-04-27T10:55:40",
+    "uzvedne": "a red fox sitting in golden autumn leaves",
+    "ip": "200.106.107.1",
+    "datums": "2026-04-27",
+    "laiks": "10:55:40",
+    "atrašanās_vieta": {
+      "pilsēta": "Bogota",
+      "valsts": "Kolumbija"
+    },
+    "psnr": 50.68,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-04-28T09:37:27",
+    "uzvedne": "a golden retriever playing in the park",
+    "ip": "82.135.72.1",
+    "datums": "2026-04-28",
+    "laiks": "09:37:27",
+    "atrašanās_vieta": {
+      "pilsēta": "Berlīne",
+      "valsts": "Vācija"
+    },
+    "psnr": 48.73,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-04-28T15:49:41",
+    "uzvedne": "misty morning over a rice terrace in Asia",
+    "ip": "177.70.100.5",
+    "datums": "2026-04-28",
+    "laiks": "15:49:41",
+    "atrašanās_vieta": {
+      "pilsēta": "Sanpaulu",
+      "valsts": "Brazīlija"
+    },
+    "psnr": 50.98,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-04-28T21:09:16",
+    "uzvedne": "tropical beach with palm trees and clear turquoise water",
+    "ip": "95.30.0.1",
+    "datums": "2026-04-28",
+    "laiks": "21:09:16",
+    "atrašanās_vieta": {
+      "pilsēta": "Maskava",
+      "valsts": "Krievija"
+    },
+    "psnr": 49.52,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-04-29T07:43:46",
+    "uzvedne": "a dragon flying over a medieval town",
+    "ip": "200.3.14.1",
+    "datums": "2026-04-29",
+    "laiks": "07:43:46",
+    "atrašanās_vieta": {
+      "pilsēta": "Buenosairesa",
+      "valsts": "Argentīna"
+    },
+    "psnr": 49.34,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-04-29T07:48:51",
+    "uzvedne": "a vintage red car on a country road",
+    "ip": "77.234.42.1",
+    "datums": "2026-04-29",
+    "laiks": "07:48:51",
+    "atrašanās_vieta": {
+      "pilsēta": "Amsterdama",
+      "valsts": "Nīderlande"
+    },
+    "psnr": 49.67,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-04-29T10:09:40",
+    "uzvedne": "colorful parrots perched on a jungle fence",
+    "ip": "103.21.124.1",
+    "datums": "2026-04-29",
+    "laiks": "10:09:40",
+    "atrašanās_vieta": {
+      "pilsēta": "Mumbaja",
+      "valsts": "Indija"
+    },
+    "psnr": 49.67,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-04-29T14:55:06",
+    "uzvedne": "an old lighthouse by the stormy sea",
+    "ip": "213.219.132.1",
+    "datums": "2026-04-29",
+    "laiks": "14:55:06",
+    "atrašanās_vieta": {
+      "pilsēta": "Vīne",
+      "valsts": "Austrija"
+    },
+    "psnr": 51.27,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-04-29T17:04:32",
+    "uzvedne": "glowing jellyfish drifting in deep dark water",
+    "ip": "41.111.192.1",
+    "datums": "2026-04-29",
+    "laiks": "17:04:32",
+    "atrašanās_vieta": {
+      "pilsēta": "Alžīra",
+      "valsts": "Alžīrija"
+    },
+    "psnr": 50.24,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-02T08:14:52",
+    "uzvedne": "ancient castle ruins covered in ivy",
+    "ip": "195.238.36.5",
+    "datums": "2026-05-02",
+    "laiks": "08:14:52",
+    "atrašanās_vieta": {
+      "pilsēta": "Lisabona",
+      "valsts": "Portugāle"
+    },
+    "psnr": 48.73,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-02T11:08:42",
+    "uzvedne": "crystal cave with glowing blue minerals",
+    "ip": "203.29.52.1",
+    "datums": "2026-05-02",
+    "laiks": "11:08:42",
+    "atrašanās_vieta": {
+      "pilsēta": "Sidneja",
+      "valsts": "Austrālija"
+    },
+    "psnr": 51.97,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-02T12:34:49",
+    "uzvedne": "a horse galloping through a summer meadow",
+    "ip": "196.46.244.5",
+    "datums": "2026-05-02",
+    "laiks": "12:34:49",
+    "atrašanās_vieta": {
+      "pilsēta": "Johannesburg",
+      "valsts": "Dienvidāfrika"
+    },
+    "psnr": 55.23,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-02T17:06:05",
+    "uzvedne": "a cup of coffee with latte art",
+    "ip": "83.219.101.1",
+    "datums": "2026-05-02",
+    "laiks": "17:06:05",
+    "atrašanās_vieta": {
+      "pilsēta": "Varšava",
+      "valsts": "Polija"
+    },
+    "psnr": 51.27,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-03T15:32:48",
+    "uzvedne": "city skyline reflected in a river at dusk",
+    "ip": "200.52.193.1",
+    "datums": "2026-05-03",
+    "laiks": "15:32:48",
+    "atrašanās_vieta": {
+      "pilsēta": "Mehiko",
+      "valsts": "Meksika"
+    },
+    "psnr": 49.8,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-03T15:47:37",
+    "uzvedne": "a girl reading under a large oak tree",
+    "ip": "77.121.7.1",
+    "datums": "2026-05-03",
+    "laiks": "15:47:37",
+    "atrašanās_vieta": {
+      "pilsēta": "Kijeva",
+      "valsts": "Ukraina"
+    },
+    "psnr": 51.63,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-03T21:34:07",
+    "uzvedne": "a robot reading a book in a library",
+    "ip": "80.232.246.1",
+    "datums": "2026-05-03",
+    "laiks": "21:34:07",
+    "atrašanās_vieta": {
+      "pilsēta": "Tallina",
+      "valsts": "Igaunija"
+    },
+    "psnr": 55.6,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-04T08:14:04",
+    "uzvedne": "a child flying a kite on a sunny beach",
+    "ip": "5.62.61.1",
+    "datums": "2026-05-04",
+    "laiks": "08:14:04",
+    "atrašanās_vieta": {
+      "pilsēta": "Dubaja",
+      "valsts": "Apvienotie Arābu Emirāti"
+    },
+    "psnr": 55.11,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-04T13:45:19",
+    "uzvedne": "autumn forest path with golden and red leaves",
+    "ip": "101.0.69.1",
+    "datums": "2026-05-04",
+    "laiks": "13:45:19",
+    "atrašanās_vieta": {
+      "pilsēta": "Seula",
+      "valsts": "Dienvidkoreja"
+    },
+    "psnr": 51.41,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-05T15:44:59",
+    "uzvedne": "northern lights over a frozen lake",
+    "ip": "91.246.220.1",
+    "datums": "2026-05-05",
+    "laiks": "15:44:59",
+    "atrašanās_vieta": {
+      "pilsēta": "Brisele",
+      "valsts": "Beļģija"
+    },
+    "psnr": 53.49,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-05T18:28:57",
+    "uzvedne": "a floating castle surrounded by clouds at sunset",
+    "ip": "103.31.4.5",
+    "datums": "2026-05-05",
+    "laiks": "18:28:57",
+    "atrašanās_vieta": {
+      "pilsēta": "Daka",
+      "valsts": "Bangladeša"
+    },
+    "psnr": 52.28,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-05T20:38:04",
+    "uzvedne": "a lighthouse beam cutting through thick fog",
+    "ip": "1.1.1.1",
+    "datums": "2026-05-05",
+    "laiks": "20:38:04",
+    "atrašanās_vieta": {
+      "pilsēta": "San Francisko",
+      "valsts": "Amerikas Savienotās Valstis"
+    },
+    "psnr": 51.31,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-06T10:01:47",
+    "uzvedne": "a cat sitting on a wooden chair",
+    "ip": "8.8.8.8",
+    "datums": "2026-05-06",
+    "laiks": "10:01:47",
+    "atrašanās_vieta": {
+      "pilsēta": "Mountain View",
+      "valsts": "Amerikas Savienotās Valstis"
+    },
+    "psnr": 50.51,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-06T23:38:12",
+    "uzvedne": "an astronaut floating in space near earth",
+    "ip": "190.246.176.1",
+    "datums": "2026-05-06",
+    "laiks": "23:38:12",
+    "atrašanās_vieta": {
+      "pilsēta": "Santjago",
+      "valsts": "Čīle"
+    },
+    "psnr": 49.62,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-07T18:36:12",
+    "uzvedne": "underwater coral reef with tropical fish",
+    "ip": "89.105.207.1",
+    "datums": "2026-05-07",
+    "laiks": "18:36:12",
+    "atrašanās_vieta": {
+      "pilsēta": "Prāga",
+      "valsts": "Čehija"
+    },
+    "psnr": 53.64,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-07T21:33:16",
+    "uzvedne": "fresh vegetables displayed at a farmers market",
+    "ip": "24.48.0.1",
+    "datums": "2026-05-07",
+    "laiks": "21:33:16",
+    "atrašanās_vieta": {
+      "pilsēta": "Toronto",
+      "valsts": "Kanāda"
+    },
+    "psnr": 55.59,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-08T14:37:14",
+    "uzvedne": "a toucan with rainbow feathers on a branch",
+    "ip": "49.204.0.5",
+    "datums": "2026-05-08",
+    "laiks": "14:37:14",
+    "atrašanās_vieta": {
+      "pilsēta": "Haidarabada",
+      "valsts": "Indija"
+    },
+    "psnr": 48.55,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-08T19:23:14",
+    "uzvedne": "snowflakes falling on a quiet village at night",
+    "ip": "202.12.29.1",
+    "datums": "2026-05-08",
+    "laiks": "19:23:14",
+    "atrašanās_vieta": {
+      "pilsēta": "Tokija",
+      "valsts": "Japāna"
+    },
+    "psnr": 55.78,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-09T12:16:33",
+    "uzvedne": "a steam train crossing a mountain bridge",
+    "ip": "220.240.141.5",
+    "datums": "2026-05-09",
+    "laiks": "12:16:33",
+    "atrašanās_vieta": {
+      "pilsēta": "Melburna",
+      "valsts": "Austrālija"
+    },
+    "psnr": 54.87,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-09T13:45:41",
+    "uzvedne": "a bowl of fresh tropical fruit on a table",
+    "ip": "195.110.112.5",
+    "datums": "2026-05-09",
+    "laiks": "13:45:41",
+    "atrašanās_vieta": {
+      "pilsēta": "Parīze",
+      "valsts": "Francija"
+    },
+    "psnr": 53.62,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-09T14:43:20",
+    "uzvedne": "a black cat with glowing green eyes",
+    "ip": "213.135.176.1",
+    "datums": "2026-05-09",
+    "laiks": "14:43:20",
+    "atrašanās_vieta": {
+      "pilsēta": "Atēnas",
+      "valsts": "Grieķija"
+    },
+    "psnr": 54.65,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-12T18:10:23",
+    "uzvedne": "a baker making bread in a rustic kitchen",
+    "ip": "146.255.56.1",
+    "datums": "2026-05-12",
+    "laiks": "18:10:23",
+    "atrašanās_vieta": {
+      "pilsēta": "Cīrihe",
+      "valsts": "Šveice"
+    },
+    "psnr": 51.09,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-12T19:17:59",
+    "uzvedne": "hot air balloons over a valley at sunrise",
+    "ip": "212.39.89.1",
+    "datums": "2026-05-12",
+    "laiks": "19:17:59",
+    "atrašanās_vieta": {
+      "pilsēta": "Sofija",
+      "valsts": "Bulgārija"
+    },
+    "psnr": 53.17,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-13T13:59:34",
+    "uzvedne": "an octopus gliding through the dark ocean",
+    "ip": "202.166.120.5",
+    "datums": "2026-05-13",
+    "laiks": "13:59:34",
+    "atrašanās_vieta": {
+      "pilsēta": "Singapūra",
+      "valsts": "Singapūra"
+    },
+    "psnr": 54.01,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-13T14:28:37",
+    "uzvedne": "mountain landscape with snow-capped peaks",
+    "ip": "185.12.60.1",
+    "datums": "2026-05-13",
+    "laiks": "14:28:37",
+    "atrašanās_vieta": {
+      "pilsēta": "Roma",
+      "valsts": "Itālija"
+    },
+    "psnr": 50.53,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-13T17:17:09",
+    "uzvedne": "abstract geometric patterns in blue and gold",
+    "ip": "62.100.200.1",
+    "datums": "2026-05-13",
+    "laiks": "17:17:09",
+    "atrašanās_vieta": {
+      "pilsēta": "Stokholma",
+      "valsts": "Zviedrija"
+    },
+    "psnr": 50.07,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-14T09:35:18",
+    "uzvedne": "cherry blossom trees in full bloom",
+    "ip": "194.187.168.1",
+    "datums": "2026-05-14",
+    "laiks": "09:35:18",
+    "atrašanās_vieta": {
+      "pilsēta": "Viļņa",
+      "valsts": "Lietuva"
+    },
+    "psnr": 54.55,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-15T18:38:16",
+    "uzvedne": "green forest path in the morning mist",
+    "ip": "194.50.185.1",
+    "datums": "2026-05-15",
+    "laiks": "18:38:16",
+    "atrašanās_vieta": {
+      "pilsēta": "Helsinki",
+      "valsts": "Somija"
+    },
+    "psnr": 54.39,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-16T19:17:04",
+    "uzvedne": "street market in a busy Asian city",
+    "ip": "88.1.56.1",
+    "datums": "2026-05-16",
+    "laiks": "19:17:04",
+    "atrašanās_vieta": {
+      "pilsēta": "Madride",
+      "valsts": "Spānija"
+    },
+    "psnr": 50.04,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-17T20:10:29",
+    "uzvedne": "a humpback whale breaching in the ocean",
+    "ip": "190.107.177.5",
+    "datums": "2026-05-17",
+    "laiks": "20:10:29",
+    "atrašanās_vieta": {
+      "pilsēta": "Lima",
+      "valsts": "Peru"
+    },
+    "psnr": 48.52,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-19T08:15:56",
+    "uzvedne": "a waterfall in a lush tropical jungle",
+    "ip": "41.191.232.1",
+    "datums": "2026-05-19",
+    "laiks": "08:15:56",
+    "atrašanās_vieta": {
+      "pilsēta": "Nairobi",
+      "valsts": "Kenija"
+    },
+    "psnr": 52.64,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-19T11:47:06",
+    "uzvedne": "sunset over ocean waves crashing on rocks",
+    "ip": "31.6.0.1",
+    "datums": "2026-05-19",
+    "laiks": "11:47:06",
+    "atrašanās_vieta": {
+      "pilsēta": "Rīga",
+      "valsts": "Latvija"
+    },
+    "psnr": 53.44,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-22T23:31:05",
+    "uzvedne": "a wolf howling at the full moon",
+    "ip": "58.82.128.1",
+    "datums": "2026-05-22",
+    "laiks": "23:31:05",
+    "atrašanās_vieta": {
+      "pilsēta": "Pekina",
+      "valsts": "Ķīna"
+    },
+    "psnr": 54.02,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-23T14:14:04",
+    "uzvedne": "a medieval knight in shining silver armor",
+    "ip": "118.99.25.1",
+    "datums": "2026-05-23",
+    "laiks": "14:14:04",
+    "atrašanās_vieta": {
+      "pilsēta": "Džakarta",
+      "valsts": "Indonēzija"
+    },
+    "psnr": 50.97,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-23T18:56:53",
+    "uzvedne": "a grand piano in an abandoned concert hall",
+    "ip": "105.235.132.5",
+    "datums": "2026-05-23",
+    "laiks": "18:56:53",
+    "atrašanās_vieta": {
+      "pilsēta": "Kaira",
+      "valsts": "Ēģipte"
+    },
+    "psnr": 54.39,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-24T09:46:31",
+    "uzvedne": "a teddy bear on a rainy windowsill",
+    "ip": "203.167.50.5",
+    "datums": "2026-05-24",
+    "laiks": "09:46:31",
+    "atrašanās_vieta": {
+      "pilsēta": "Oklenda",
+      "valsts": "Jaunzēlande"
+    },
+    "psnr": 54.46,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-24T12:34:46",
+    "uzvedne": "a bicycle leaning against a brick wall",
+    "ip": "193.226.1.1",
+    "datums": "2026-05-24",
+    "laiks": "12:34:46",
+    "atrašanās_vieta": {
+      "pilsēta": "Bukareste",
+      "valsts": "Rumānija"
+    },
+    "psnr": 50.29,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-24T13:14:32",
+    "uzvedne": "futuristic city at night with neon lights",
+    "ip": "81.2.69.142",
+    "datums": "2026-05-24",
+    "laiks": "13:14:32",
+    "atrašanās_vieta": {
+      "pilsēta": "Londona",
+      "valsts": "Lielbritānija"
+    },
+    "psnr": 52.89,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-25T14:49:18",
+    "uzvedne": "a cozy fireplace in a winter cabin",
+    "ip": "84.15.184.1",
+    "datums": "2026-05-25",
+    "laiks": "14:49:18",
+    "atrašanās_vieta": {
+      "pilsēta": "Budapešta",
+      "valsts": "Ungārija"
+    },
+    "psnr": 55.69,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  },
+  {
+    "laikzīme": "2026-05-26T07:01:41.461178",
+    "uzvedne": "a cat on a chair",
+    "ip": "95.68.84.94",
+    "datums": "2026-05-26",
+    "laiks": "07:00:32",
+    "atrašanās_vieta": {
+      "pilsēta": "Riga",
+      "valsts": "Latvia"
+    },
+    "psnr": 40.83,
+    "fails": "output/watermarked_meta.png",
+    "metode": "DCT"
+  }
+]
